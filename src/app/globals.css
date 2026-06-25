@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── DESIGN.md base tokens ──────────────────────────────────────
+ * canvas #faf9f5  ink #141413  body #3d3d3a  primary #cc785c
+ * 这里只放全局重置 + 排版默认，shadcn 组件的 token 在 M2 引入。
+ * ────────────────────────────────────────────────────────────── */
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: theme("colors.canvas");
+  color: theme("colors.body");
+  font-family: theme("fontFamily.sans");
+}
+
+h1,
+h2,
+h3 {
+  font-family: theme("fontFamily.display");
+  color: theme("colors.ink");
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* 浅色分隔线 / 边框，对齐 hairline token */
+hr {
+  border-color: theme("colors.hairline");
+}
